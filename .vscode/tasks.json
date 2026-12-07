@@ -1,0 +1,23 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Scaffold Next.js app",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"create-next-app@latest",
+				".",
+				"--ts",
+				"--tailwind",
+				"--eslint",
+				"--app",
+				"--src-dir",
+				"--use-npm",
+				"--yes"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
